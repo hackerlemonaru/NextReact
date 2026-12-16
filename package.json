@@ -3,3 +3,10 @@
   "version": "1.0.0",
   "description": "Next React SFC Definitions",
   "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stevangoode/NextReact.git"
+  },
+  "author": "Stevan Goode <stevan.goode@skybettingandgaming.com>",
