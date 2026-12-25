@@ -11,3 +11,9 @@
   },
   "author": "Stevan Goode <stevan.goode@skybettingandgaming.com>",
   "license": "MIT",
+  "homepage": "https://github.com/stevangoode/NextReact#readme",
+  "dependencies": {
+    "@types/react": "^16.0.25",
+    "redux": "^3.7.2"
+  }
+}
